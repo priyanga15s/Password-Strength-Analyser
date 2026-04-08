@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cyber Password Strength Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🔐 CYBER PASSWORD ANALYZER</h2>
+
+    <div class="input-box">
+        <input type="password" id="password" placeholder="Enter password" oninput="checkPassword()">
+        <span onclick="togglePassword()" id="eye">👁️</span>
+    </div>
+
+    <div class="strength-bar">
+        <div id="strength-fill"></div>
+    </div>
+
+    <p id="status"></p>
+
+    <!-- Criteria -->
+    <div class="criteria">
+        <p>Password must contain:</p>
+        <div class="criteria-bar">
+            <span id="c1">8+ chars</span>
+            <span id="c2">A-Z</span>
+            <span id="c3">a-z</span>
+            <span id="c4">0-9</span>
+            <span id="c5">@#$</span>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
